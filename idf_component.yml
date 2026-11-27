@@ -1,0 +1,4 @@
+version: "0.1.0"
+description: "Lightweight ESP-IDF C++20 drivers for debounced GPIO buttons and 4x quadrature rotary encoders."
+dependencies:
+  idf: ">=5.0"
